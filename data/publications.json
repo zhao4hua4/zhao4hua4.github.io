@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "2.1",
     "mode": "public",
-    "record_date": "2026-09-22"
+    "record_date": "2026-11-29"
   },
   "publications": [
     {
@@ -15,27 +15,31 @@
       ],
       "authors_complete": true,
       "year": 2026,
-      "status": "accepted",
+      "status": "published",
+      "publication_form": "proceedings",
+      "publication_date": "2026-10",
       "venue": "2026 Conference on Empirical Methods in Natural Language Processing",
       "venue_short": "EMNLP 2026",
       "venue_type": "main_conference",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2605.01017",
-      "arxiv": "2605.01017",
-      "preprint_version": "v4",
+      "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "publisher": "Association for Computational Linguistics",
+      "first_page": "8659",
+      "last_page": "8678",
+      "doi": "10.18653/2026.emnlp-main.379",
+      "url": "https://aclanthology.org/2026.emnlp-main.379/",
       "project_ids": [
         "xhs-score"
       ],
-      "last_verified": "2026-09-09",
+      "last_verified": "2026-11-29",
       "slug": "xhs-score",
-      "summary": "Introduces reader-grounded NLP through a benchmark that connects perceived social comparison, model evaluation and human validation.",
+      "summary": "In a human pilot, model-generated posts shifted readers’ sense of standing. XHS-SCoRE shows where prompted models struggle to recognise social comparison in naturally occurring posts.",
       "page_url": "https://zhao4hua4.github.io/publications/#xhs-score",
       "project_urls": [
         "https://zhao4hua4.github.io/work/xhs-score/"
       ],
       "citation_url": "https://zhao4hua4.github.io/citations/xhs-score.bib",
       "paper_availability": "available",
-      "paper_kind": "preprint"
+      "paper_kind": "publisher"
     },
     {
       "id": "pub-cue-visibility",
@@ -78,25 +82,31 @@
       ],
       "authors_complete": true,
       "year": 2026,
-      "status": "accepted",
+      "status": "published",
+      "publication_form": "proceedings",
+      "publication_date": "2026-10",
       "venue": "First Workshop on Open Reasoning Across Cultures & Languages",
       "venue_short": "ORACLE 2026",
       "venue_type": "workshop",
-      "doi": null,
-      "url": null,
+      "booktitle": "The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE)",
+      "publisher": "Association for Computational Linguistics",
+      "first_page": "515",
+      "last_page": "533",
+      "doi": "10.18653/2026.oracle-main.35",
+      "url": "https://aclanthology.org/2026.oracle-main.35/",
       "project_ids": [
         "prompt-interface"
       ],
-      "last_verified": "2026-09-09",
+      "last_verified": "2026-11-29",
       "slug": "prompt-interface",
-      "summary": "Decomposes the multilingual evaluation interface into instruction language, semantic labels and answer mappings.",
+      "summary": "On Chinese–English XNLI, changing category names and answer symbols can shrink or reverse a measured prompt-language advantage. The paper traces these effects across models.",
       "page_url": "https://zhao4hua4.github.io/publications/#prompt-interface",
       "project_urls": [
         "https://zhao4hua4.github.io/work/prompt-interface/"
       ],
       "citation_url": "https://zhao4hua4.github.io/citations/prompt-interface.bib",
-      "paper_availability": "coming_soon",
-      "paper_kind": null
+      "paper_availability": "available",
+      "paper_kind": "publisher"
     },
     {
       "id": "pub-emotional-valence",

@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "2.1",
     "mode": "public",
-    "record_date": "2026-09-22"
+    "record_date": "2026-11-29"
   },
   "index": {
     "name": "Hua Zhao · Research and technology",
@@ -88,7 +88,7 @@
       },
       {
         "title": "Resources — Hua Zhao",
-        "description": "Published papers and preprints, code, research protocols and conference presentation materials from Hua Zhao.",
+        "description": "Conference proceedings, journal articles, research code and presentation materials from Hua Zhao.",
         "url": "https://zhao4hua4.github.io/resources/"
       },
       {
@@ -212,7 +212,7 @@
     "notes": [
       "Reader-grounded NLP is the umbrella concept; XHS-SCoRE and the cue-visibility audit are constituent studies.",
       "Publication status, project stage and paper availability are separate fields.",
-      "In publication records, url is the publisher or preprint destination; page_url and project_urls identify pages on this site.",
+      "For available papers, url links to the paper and doi gives its persistent identifier when assigned. Use page_url and project_urls to explore the work on this site.",
       "A null paper URL with paper_availability coming_soon means no public paper link is available.",
       "Evidence records describe aggregate findings with units, scope and source availability."
     ]

@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "2.1",
     "mode": "public",
-    "record_date": "2026-09-22"
+    "record_date": "2026-11-29"
   },
   "evidence": [
     {
@@ -12,12 +12,12 @@
       "label": "reader-grounded posts",
       "unit": "posts",
       "scope": "XHS-SCoRE benchmark corpus",
-      "source_url": "https://arxiv.org/html/2605.01017v4",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.379.pdf#page=3",
+      "source_description": "EMNLP 2026 proceedings, Section 4.3, p. 8661",
       "project_id": "xhs-score",
       "project_url": "https://zhao4hua4.github.io/work/xhs-score/#evidence",
-      "source_description": "Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect",
       "source_availability": "available",
-      "last_verified": "2026-09-09"
+      "last_verified": "2026-11-29"
     },
     {
       "id": "xhs-encoder-f1",
@@ -26,12 +26,12 @@
       "label": "supervised Macro-F1",
       "unit": "score, 0–1",
       "scope": "Chinese RoBERTa, fixed in-domain test split",
-      "source_url": "https://arxiv.org/html/2605.01017v4",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.379.pdf#page=6",
+      "source_description": "EMNLP 2026 proceedings, Table 2, p. 8664",
       "project_id": "xhs-score",
       "project_url": "https://zhao4hua4.github.io/work/xhs-score/#evidence",
-      "source_description": "Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect",
       "source_availability": "available",
-      "last_verified": "2026-09-09"
+      "last_verified": "2026-11-29"
     },
     {
       "id": "xhs-prompted-f1",
@@ -43,12 +43,12 @@
       "label": "zero-shot LLM Macro-F1",
       "unit": "score, 0–1",
       "scope": "Primary prompted comparison",
-      "source_url": "https://arxiv.org/html/2605.01017v4",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.379.pdf#page=6",
+      "source_description": "EMNLP 2026 proceedings, Table 2, p. 8664",
       "project_id": "xhs-score",
       "project_url": "https://zhao4hua4.github.io/work/xhs-score/#evidence",
-      "source_description": "Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect",
       "source_availability": "available",
-      "last_verified": "2026-09-09"
+      "last_verified": "2026-11-29"
     },
     {
       "id": "cue-encoders",

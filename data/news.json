@@ -2,9 +2,23 @@
   "meta": {
     "schema_version": "2.1",
     "mode": "public",
-    "record_date": "2026-09-22"
+    "record_date": "2026-11-29"
   },
   "news": [
+    {
+      "date": "2026-10-29",
+      "display_date": "29 Oct 2026",
+      "title": "Prompt as Stratified Interface at the ORACLE workshop",
+      "summary": "Our EMNLP workshop paper examines how the labels in a prompt change what a Chinese–English reasoning benchmark measures.",
+      "url": "https://zhao4hua4.github.io/work/prompt-interface/"
+    },
+    {
+      "date": "2026-10-27",
+      "display_date": "27 Oct 2026",
+      "title": "XHS-SCoRE at the EMNLP 2026 main conference",
+      "summary": "Our main-conference paper introduces a benchmark for the social comparisons readers experience on Xiaohongshu. Explore the findings in the interactive poster or read the published paper.",
+      "url": "https://zhao4hua4.github.io/work/xhs-score/"
+    },
     {
       "date": "2026-09-22",
       "display_date": "22 Sep 2026",
@@ -18,13 +32,6 @@
       "title": "EmailHub MCP v0.1.0 preview released",
       "summary": "A self-hosted email workspace with bilingual search and authenticated tools for AI assistants. Source, documentation and Linux packages are available.",
       "url": "https://zhao4hua4.github.io/work/emailhub-mcp/"
-    },
-    {
-      "date": "2026-08-22",
-      "display_date": "22 Aug 2026",
-      "title": "XHS-SCoRE accepted to EMNLP 2026 Main.",
-      "summary": "Our work on reader-grounded NLP brings human interpretation into language-model evaluation.",
-      "url": "https://zhao4hua4.github.io/work/xhs-score/"
     }
   ]
 }
