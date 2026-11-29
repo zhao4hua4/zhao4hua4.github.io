@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "2.1",
     "mode": "public",
-    "record_date": "2026-09-22"
+    "record_date": "2026-11-29"
   },
   "projects": [
     {
@@ -33,8 +33,8 @@
       "publication_id": "pub-xhs-score",
       "links": [
         {
-          "label": "Read preprint",
-          "url": "https://arxiv.org/abs/2605.01017",
+          "label": "Read on ACL Anthology",
+          "url": "https://aclanthology.org/2026.emnlp-main.379/",
           "kind": "paper"
         },
         {
@@ -59,7 +59,7 @@
           "kind": "resource"
         }
       ],
-      "last_verified": "2026-09-09",
+      "last_verified": "2026-11-29",
       "category": "nlp",
       "url": "https://zhao4hua4.github.io/work/xhs-score/",
       "concept_url": "https://zhao4hua4.github.io/work/#reader-grounded-nlp",
@@ -92,7 +92,7 @@
         }
       ],
       "project_stage": "completed_study",
-      "publication_status": "accepted",
+      "publication_status": "published",
       "setting": "Text-only Xiaohongshu posts, a defined reader group, and fixed in-domain splits: 8,350 training, 2,783 validation and 2,783 test posts. Supervised and zero-shot results describe their respective training settings. The 29-participant pilot evaluates generated stimuli.",
       "access_statement": "Protocols, model runners, prompts, generated examples, predictions and aggregate diagnostics are available under CC BY-NC 4.0. Raw platform posts remain restricted."
     },
@@ -168,7 +168,7 @@
       "concept_id": null,
       "summary": "A layered account of how instructions, labels and answer mappings shape multilingual model evaluation.",
       "contribution": "We study the prompt as a stratified interface. A Chinese–English natural-language-inference experiment separates instruction language, category names, arbitrary answer symbols and output requirements, making label-mediated effects explicit.",
-      "finding": "The study identifies label presentation as a component of apparent prompt-language effects. Its contribution is a controlled way to analyse the interface through which multilingual model capability is measured.",
+      "finding": "Replacing category names with A/B/C nearly erased Qwen3-8B’s measured Chinese-interface advantage on both input languages. Llama-3.1-70B retained an advantage on Chinese inputs. These differences show how the choice of labels can shape a multilingual evaluation score.",
       "methods": [
         {
           "title": "Separate the layers",
@@ -184,9 +184,14 @@
         }
       ],
       "relevance": "Model comparisons depend on how a task is presented. Separating the interface into controlled components gives evaluation teams a clearer basis for interpreting changes in multilingual performance.",
-      "artifact_access": "public_materials",
+      "artifact_access": "public",
       "publication_id": "pub-prompt-interface",
       "links": [
+        {
+          "label": "Read on ACL Anthology",
+          "url": "https://aclanthology.org/2026.oracle-main.35/",
+          "kind": "paper"
+        },
         {
           "label": "Interactive poster",
           "url": "/work/prompt-interface/poster/",
@@ -200,7 +205,7 @@
           "featured": false
         }
       ],
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-11-29",
       "category": "nlp",
       "url": "https://zhao4hua4.github.io/work/prompt-interface/",
       "concept_url": null,
@@ -233,9 +238,9 @@
         }
       ],
       "project_stage": "completed_study",
-      "publication_status": "accepted",
+      "publication_status": "published",
       "setting": "Chinese–English natural-language inference with controlled label interfaces. The analysis concerns behavioural effects of task presentation.",
-      "access_statement": "Explore the interactive poster and public reproducibility repository. Paper · Coming soon."
+      "access_statement": "Read the ORACLE workshop paper in the ACL Anthology. The interactive poster walks through the experiments, and the repository documents the prompt configurations and reported results."
     },
     {
       "id": "tanglang",
